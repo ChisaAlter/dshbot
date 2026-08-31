@@ -1,0 +1,26 @@
+{
+  "startedAt": "2026-08-31T03:29:05.068Z",
+  "steps": [
+    {
+      "id": "roster",
+      "at": "2026-08-31T03:29:07.865Z",
+      "ok": true,
+      "note": "Alpha,Beta,RoomLive"
+    },
+    {
+      "id": "one-to-one-confirm",
+      "at": "2026-08-31T03:29:09.356Z",
+      "ok": true,
+      "hasToken": true
+    },
+    {
+      "id": "group-rotation-round2",
+      "at": "2026-08-31T03:29:56.184Z",
+      "ok": true,
+      "tokenCount": 3,
+      "sawToken": true,
+      "elapsedMs": 43681,
+      "renderErrAfter": false
+    }
+  ]
+}

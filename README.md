@@ -49,9 +49,10 @@ half-publishing.
 
 ## What it does
 
-- Sidebar "Bots" tab (`sidebar.nav.tab` slot): 1:1 bot contacts and group
-  rooms, sessions created with `origin: 'dshbot'` (hidden from workspace
-  session lists).
+- Desktop fork: sidebar "Bots" tab (`sidebar.nav.tab` / `sidebar.page`).
+  Official `@deepseek-ai/dsh`: footer Bots control (`sidebar.footer.action`)
+  opening the same roster panel. Sessions are created with `origin: 'dshbot'`
+  (hidden from workspace session lists).
 - Group rooms follow the Grok talking-circle contract: the room parent never
   calls a chat model; scheduling is peer-equal rounds over
   `ask_participant`, members deliver visible text only through

@@ -1,0 +1,123 @@
+{
+  "startedAt": "2026-08-31T03:18:16.169Z",
+  "steps": [
+    {
+      "id": "app-loaded",
+      "at": "2026-08-31T03:18:18.934Z",
+      "ok": true,
+      "trigger": {
+        "aria": "Bots",
+        "expanded": "false"
+      }
+    },
+    {
+      "id": "bots-panel",
+      "at": "2026-08-31T03:18:19.414Z",
+      "ok": true,
+      "snippet": "New Session\nWorkspaces\ndshbot-ws\nNew Session\ndshbot-ws\n6min\ndshbot-ws\n6min\nBots\nBots\nCancel\nShow hidden\nNo bots yet\nUse the plus button to add a contact or group. Groups need 2–6 members.\nSettings\nInto the Unknown\nPreview\ndshbot-ws\nStandard mode\nFull access\nGrok 4.6\nDetails\nClick a tool row in the m"
+    },
+    {
+      "id": "add-workspace",
+      "at": "2026-08-31T03:18:19.793Z",
+      "ok": true,
+      "note": "already listed"
+    },
+    {
+      "id": "create-alpha",
+      "at": "2026-08-31T03:18:22.031Z",
+      "ok": true,
+      "model": {
+        "ok": true,
+        "value": "ayase::grok-4.6",
+        "text": "Ayase / Grok 4.6"
+      },
+      "workspace": {
+        "ok": true,
+        "value": "39913f8e-a1a3-49a4-89c9-3d9d41723e83",
+        "text": "dshbot-ws"
+      }
+    },
+    {
+      "id": "create-beta",
+      "at": "2026-08-31T03:18:24.753Z",
+      "ok": true,
+      "model": {
+        "ok": true,
+        "value": "ayase::grok-4.6",
+        "text": "Ayase / Grok 4.6"
+      },
+      "workspace": {
+        "ok": true,
+        "value": "39913f8e-a1a3-49a4-89c9-3d9d41723e83",
+        "text": "dshbot-ws"
+      }
+    },
+    {
+      "id": "roster",
+      "at": "2026-08-31T03:18:25.233Z",
+      "ok": true,
+      "rows": [
+        {
+          "name": "Alpha",
+          "preview": "grok-4.6"
+        },
+        {
+          "name": "Beta",
+          "preview": "grok-4.6"
+        }
+      ]
+    },
+    {
+      "id": "workspace-pick-1to1",
+      "at": "2026-08-31T03:18:26.375Z",
+      "ok": true,
+      "note": "already-ready"
+    },
+    {
+      "id": "one-to-one",
+      "at": "2026-08-31T03:18:27.694Z",
+      "ok": true,
+      "hasExact": true
+    },
+    {
+      "id": "group-create",
+      "at": "2026-08-31T03:18:30.198Z",
+      "ok": true
+    },
+    {
+      "id": "workspace-pick-group",
+      "at": "2026-08-31T03:18:30.518Z",
+      "ok": true,
+      "note": "already-ready"
+    },
+    {
+      "id": "group-alpha-speak",
+      "at": "2026-08-31T03:21:31.865Z",
+      "ok": false,
+      "note": "waitBodyIncludes timeout: ALPHA_SPEAK\n---\nNew Session\nWorkspaces\ndshbot-ws\nRunning\n1 subagent running\nIntroduce Yourselves in One Sentence\n2min\nCompleted\nAlpha\n2min\ndshbot-ws\n9min\ndshbot-ws\n9min\nBots\nSettings\nIntroduce Yourselves in One Sentence\n/\n6 subagents\ndshbot-room\nSession log\nChat\nTrajectory\nPlease both introduce yourselves in one sentence. Speak now; do not pass.\n03:18\nContext injection\n@deepseek-ai/dsh-system-prompt\nAlpha\nError: tool \"send_room_message\" returned invalid output: output.r"
+    },
+    {
+      "id": "group-beta-speak",
+      "at": "2026-08-31T03:24:32.382Z",
+      "ok": false,
+      "note": "waitBodyIncludes timeout: BETA_SPEAK\n---\nNew Session\nWorkspaces\ndshbot-ws\nIntroduce Yourselves in One Sentence\n3min\nCompleted\nAlpha\n3min\ndshbot-ws\n9min\ndshbot-ws\n10min\nBots\nSettings\nIntroduce Yourselves in One Sentence\n/\n6 subagents\ndshbot-room\nSession log\nChat\nTrajectory\nPlease both introduce yourselves in one sentence. Speak now; do not pass.\n03:18\nContext injection\n@deepseek-ai/dsh-system-prompt\nAlpha\nError: tool \"send_room_message\" returned invalid output: output.render failed: userRender is"
+    },
+    {
+      "id": "group-rotation",
+      "at": "2026-08-31T03:24:32.464Z",
+      "ok": false,
+      "alpha": false,
+      "beta": false,
+      "snippet": "New Session\nWorkspaces\ndshbot-ws\nIntroduce Yourselves in One Sentence\n3min\nCompleted\nAlpha\n3min\ndshbot-ws\n9min\ndshbot-ws\n10min\nBots\nSettings\nIntroduce Yourselves in One Sentence\n/\n6 subagents\ndshbot-room\nSession log\nChat\nTrajectory\nPlease both introduce yourselves in one sentence. Speak now; do not pass.\n03:18\nContext injection\n@deepseek-ai/dsh-system-prompt\nAlpha\nError: tool \"send_room_message\" returned invalid output: output.render failed: userRender is not a function\nError: tool \"send_room_message\" returned invalid output: output.render failed: userRender is not a function\nBeta\nError: tool \"send_room_message\" returned invalid output: output.render failed: userRender is not a function\nBeta\nError: tool \"send_room_message\" returned invalid output: output.render failed: userRender is not a "
+    },
+    {
+      "id": "settings-models",
+      "at": "2026-08-31T03:24:38.079Z",
+      "ok": false,
+      "note": "Waiting failed: 5000ms exceeded"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "finishedAt": "2026-08-31T03:24:38.079Z"
+}
