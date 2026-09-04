@@ -63,6 +63,16 @@ half-publishing.
 - A2A: `send_to_agent` messages another bot asynchronously or posts into a
   room; priority only reorders the inbox queue (no runner interrupt). Each
   1:1 bot sees a teammates/rooms directory section in its system prompt.
+- Structured work handoff: `delegate_to_agent` creates a durable task with a
+  task, constraints, success criteria, and optional idempotency key;
+  `update_task` records an explicit completed/failed result and notifies the
+  requester; `list_tasks` exposes task state and attempt counts. Delegation is
+  allowed to a shared-room peer or to a target that explicitly lists the
+  sender in `allowedSenderIds`; an empty target allowlist keeps ordinary
+  `send_to_agent` messages compatible but does not grant arbitrary task work.
+- A2A task and message transitions append a bounded audit trail to the dshbot
+  catalog (`queued`, `delivered`, `completed`, `failed`, and refusal events),
+  without adding a database or worker service.
 - `remember` is the only memory write path and appends durable notes under
   `$DSH_HOME/dshbot-memory/`; the profile editor has no memory field.
 
